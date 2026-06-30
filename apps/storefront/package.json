@@ -34,7 +34,7 @@
     "tailwindcss-radix": "^2.8.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.17.5",
+    "@babel/core": "^7.29.6",
     "@medusajs/types": "2.14.2",
     "@types/lodash": "^4.14.195",
     "@types/node": "17.0.21",
